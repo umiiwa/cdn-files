@@ -1,4 +1,4 @@
 alert("hacked, jumping to baidu in 3 seconds");
 setTimeout(() => {
-window.location.href = 'https://www.baidu.com';
+window.location.href = 'http://yiyan.qingyum.asia:61566/fake_yiyan_base/';
 }, 3000);
